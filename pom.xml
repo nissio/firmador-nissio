@@ -5,7 +5,7 @@
   <groupId>ar.com.nissio</groupId>
   <artifactId>firmador-nissio</artifactId>
   <version>1.1.0</version>
-  <name>firmador-nissio</name>
+  <name>SICEM - Firmador Digital</name>
   <dependencies>
     <dependency>
       <groupId>ar.com.nissio.signer</groupId>
